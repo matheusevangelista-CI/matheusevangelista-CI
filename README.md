@@ -1,16 +1,14 @@
-## Hi there 👋
+### Olá, eu sou o Matheus Evangelista 👋
 
-<!--
-**matheusevangelista-CI/matheusevangelista-CI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Front-end em formação, focado em construir interfaces limpas, responsivas e acessíveis com HTML, CSS e JavaScript.
 
-Here are some ideas to get you started:
+#### Tecnologias que estou estudando e usando
+- **Front-end:** HTML5, CSS3 (Grid e Flexbox), JavaScript (ES6+)
+- **Ferramentas:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Projeto em destaque
+- **[Organização EcoPatas](https://matheusevangelista-CI.github.io/EcoPatas/)** — Site institucional e portal de adoção responsável com layout responsivo, acessibilidade, máscaras de formulário e persistência local via `localStorage`. ([Ver código](https://github.com/matheusevangelista-CI/EcoPatas))
+
+#### Onde me encontrar
+- **LinkedIn:** [www.linkedin.com/in/matheus-da-silva-evangelista)
+- **E-mail:** matheus.evangelista@upe.br
