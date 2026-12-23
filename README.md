@@ -10,5 +10,5 @@ Desenvolvedor Front-end em formação, focado em construir interfaces limpas, re
 - **[Organização EcoPatas](https://matheusevangelista-CI.github.io/EcoPatas/)** — Site institucional e portal de adoção responsável com layout responsivo, acessibilidade, máscaras de formulário e persistência local via `localStorage`. ([Ver código](https://github.com/matheusevangelista-CI/EcoPatas))
 
 #### Onde me encontrar
-- **LinkedIn:** [linkedin.com/in/matheus-da-silva-evangelista](www.linkedin.com/in/matheus-evangelista-dev)
+- **LinkedIn:** [linkedin.com/in/matheus-evangelista-dev](https://www.linkedin.com/in/matheus-evangelista-dev)
 - **E-mail:** matheus.evangelista@upe.br
